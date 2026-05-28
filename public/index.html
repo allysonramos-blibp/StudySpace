@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudySpace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">StudySpace</div>
+        <nav>
+            <a href="#" class="nav-link active" data-target="view-inicio">PÁGINA INICIAL</a>
+            <a href="#" class="nav-link" data-target="view-quem-somos">QUEM SOMOS NÓS</a>
+            <a href="#" class="nav-link" data-target="view-materiais">MATERIAIS</a>
+            <a href="#" class="nav-link" data-target="view-faq">FAQ</a>
+            <a href="#" class="nav-link" data-target="view-contato">CONTATO</a>
+        </nav>
+        <div class="search-icon">&#128269;</div>
+    </header>
+
+    <div id="view-inicio" class="pagina-view active">
+        <section class="slider-container">
+            <div class="slider">
+                <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1600');">
+                    <div class="slide-content">
+                        <h1>STUDYSPACE</h1>
+                        <p>Espaço para estudar, criar tarefas, organizar por categorias e mostrar conhecimento</p>
+                    </div>
+                </div>
+                <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=1600');">
+                    <div class="slide-content">
+                        <h1>GERENCIE SEU TEMPO</h1>
+                        <p>Acompanhe o status de suas pendências em tempo real com máxima eficiência</p>
+                    </div>
+                </div>
+                <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1600');">
+                    <div class="slide-content">
+                        <h1>HUB DE MATERIAIS</h1>
+                        <p>Acesse artigos e metodologias técnicas consumidas direto do banco de dados</p>
+                    </div>
+                </div>
+            </div>
+            <button class="slider-btn prev-btn">&#10094;</button>
+            <button class="slider-btn next-btn">&#10095;</button>
+        </section>
+        
+        <section class="container">
+            <div id="intro-inicial" class="intro-text"></div>
+        </section>
+    </div>
+
+    <div id="view-quem-somos" class="pagina-view">
+        <section class="banner-section banner-quem-somos">
+            <h1>QUEM SOMOS NÓS?</h1>
+        </section>
+        <section class="container" id="lista-equipe"></section>
+    </div>
+
+    <div id="view-materiais" class="pagina-view">
+        <section class="banner-section banner-materiais">
+            <h1>MATERIAIS</h1>
+            <p>Espaço para estudar, criar tarefas, organizar por categorias e mostrar conhecimento</p>
+        </section>
+        
+        <section class="filter-section">
+            <div class="filter-container">
+                <button class="filter-btn active" data-category="todos">Todos</button>
+                <button class="filter-btn" data-category="frontend">Frontend</button>
+                <button class="filter-btn" data-category="backend">Backend</button>
+                <button class="filter-btn" data-category="metodologias">Metodologias</button>
+            </div>
+        </section>
+
+        <section class="container gray-bg" style="padding-top: 40px;">
+            <div id="lista-posts" class="blog-grid"></div>
+        </section>
+    </div>
+
+    <div id="view-faq" class="pagina-view">
+        <section class="banner-section banner-faq">
+            <h1>FAQ</h1>
+        </section>
+        <section class="container">
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-pergunta">
+                        <h3>Como o StudySpace ajuda na minha rotina?</h3>
+                        <span class="faq-seta">&#10224;</span>
+                    </div>
+                    <div class="faq-resposta">
+                        <p>O StudySpace centraliza suas principais necessidades acadêmicas. Ele permite que você leia artigos e dicas de estudo na nossa seção de materiais e acesse ferramentas de gerenciamento para acompanhar suas obrigações diárias de forma simples e intuitiva.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-pergunta">
+                        <h3>Os artigos da seção de Materiais são atualizados?</h3>
+                        <span class="faq-seta">&#10224;</span>
+                    </div>
+                    <div class="faq-resposta">
+                        <p>Sim! Todos os posts e artigos informativos que você visualiza na plataforma são armazenados e consumidos diretamente de um banco de dados relacional (MySQL), garantindo que novos conteúdos possam ser personalizados dinamicamente.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-pergunta">
+                        <h3>Como posso sugerir melhorias para a plataforma?</h3>
+                        <span class="faq-seta">&#10224;</span>
+                    </div>
+                    <div class="faq-resposta">
+                        <p>Você pode entrar em contato diretamente conosco preenchendo o formulário na aba "Contato" ou enviando um e-mail para nossa equipe de desenvolvedores.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="view-contato" class="pagina-view">
+        <section class="banner-section banner-contato">
+            <h1>CONTATO</h1>
+        </section>
+        <section class="container gray-bg">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2>Entre em Contato</h2>
+                    <p>Tem alguma dúvida, sugestão ou feedback sobre o StudySpace? Ficaremos felizes em ouvir você! Preencha o formulário ao lado ou utilize o nosso canal de atendimento por e-mail.</p>
+                    <div class="contact-details">
+                        <p><strong>E-mail de Suporte:</strong></p>
+                        <p><a href="mailto:allysonramos350@gmail.com" class="email-link">allysonramos350@gmail.com</a></p>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form id="form-contato">
+                        <div class="form-group">
+                            <label for="nome">Nome completo:</label>
+                            <input type="text" id="nome" placeholder="Seu nome aqui" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail de contato:</label>
+                            <input type="email" id="email" placeholder="seuemail@exemplo.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem:</label>
+                            <textarea id="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 StudySpace - Desenvolvido por Allyson e Amanda</p>
+    </footer>
+
+    <div id="post-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <img id="modal-imagem" src="" alt="Imagem do Post">
+            <h2 id="modal-titulo"></h2>
+            <div id="modal-conteudo"></div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
