@@ -1,5 +1,3 @@
-
-```markdown
 # StudySpace 🚀
 
 O **StudySpace** é um ecossistema digital completo projetado para otimizar a rotina académica e de desenvolvimento de estudantes. A plataforma une o gerenciamento prático de obrigações diárias a um hub dinâmico de artigos técnicos e dicas sobre engenharia de software, consumidos em tempo real a partir de uma infraestrutura de banco de dados relacional.
